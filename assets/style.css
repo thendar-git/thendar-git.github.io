@@ -210,6 +210,7 @@ h2 {
   list-style: none;
 }
 .game-tile {
+  position: relative;
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -227,7 +228,14 @@ h2 {
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.3);
   text-decoration: none;
 }
-.game-tile:focus-visible { outline: 3px solid var(--glow); outline-offset: 4px; }
+.game-tile:focus-visible,
+.game-tile:has(.tile-link:focus-visible) { outline: 3px solid var(--glow); outline-offset: 4px; }
+/* the title link covers the whole card; the store link sits above it */
+.tile-link { color: inherit; text-decoration: none; }
+.tile-link:hover { text-decoration: none; }
+.tile-link:focus-visible { outline: none; }
+.tile-link::after { content: ""; position: absolute; inset: 0; }
+.store-link { position: relative; z-index: 1; display: inline-block; padding: 4px 0; }
 .game-tile img {
   display: block;
   width: 100%;
