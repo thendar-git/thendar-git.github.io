@@ -1,6 +1,6 @@
 # thendar-git.github.io
 
-Games by Thendar, served by GitHub Pages at https://thendar-git.github.io.
+Games by Thendar Games (contact: thendar-games@gmail.com), served by GitHub Pages at https://thendar-git.github.io.
 
 - `index.html`: the games page, one large tile per game.
 - `word-jungle/`: Word Jungle's page, its images (`img/`) and its privacy policy (`privacy/`, linked from Play Console and from the app). It is hidden from the games page for now; its tile is commented out in `index.html`.
