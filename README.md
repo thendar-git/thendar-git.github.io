@@ -2,7 +2,7 @@
 
 Games by Thendar Games (contact: thendar-games@gmail.com), served by GitHub Pages at https://thendar-git.github.io.
 
-- `index.html`: the games page, one large tile per game.
+- `index.html`: the games page: a splash with the game icons, then one wide tile per game. Its theme is `assets/home.css`, which loads after `style.css`.
 - `word-jungle/`: Word Jungle's page, its images (`img/`) and its privacy policy (`privacy/`, linked from Play Console and from the app). It is hidden from the games page for now; its tile is commented out in `index.html`.
 - `Space_Jargon/`: Space Jargon's page and its images (`img/`). Its theme is `assets/space-jargon.css`, which loads after `style.css`. Its privacy policy is in `privacy/`, a copy of the one on the Google Sites page. Its terms of service are in `terms/`.
 - `space-jargon-jr/`: Space Jargon Jr's page, its images (`img/`) its privacy policy (`privacy/`) and its terms of service (`terms/`). Its bright theme is `assets/space-jargon-jr.css`, which loads after `style.css`.
